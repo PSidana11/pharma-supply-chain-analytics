@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+learn.py
+learn2.py
+learn3.py
+script_one_check.py
+forecast_accuracy.csv
+forecast_all_models.csv
+forecast_best_model.csv
+forecast_summary.csv
